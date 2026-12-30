@@ -1,0 +1,22 @@
+{
+  "name": "ME 2.0 VERSION",
+  "short_name": "ME 2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#84CC16",
+  "description": "Personal discipline, productivity, growth and reflection.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
